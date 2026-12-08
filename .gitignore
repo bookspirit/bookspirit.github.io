@@ -1,0 +1,4 @@
+# local test runs and screenshots (the site is plain static files)
+.taste-skill/
+shots/
+node_modules/
